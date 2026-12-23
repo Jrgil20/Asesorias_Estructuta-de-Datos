@@ -13,7 +13,7 @@ Repositorio de ejercicios, ejemplos guiados y asesorías de **Estructuras de Dat
 | [`Vec_Sort/`](Vec_Sort/) | Ordenamiento de vectores (`SelectionSort.cpp`). |
 | [`list/`](list/) | Implementación y operaciones básicas de listas (`list.cpp`). |
 | [`Stack/`](Stack/) | Pilas en C++ (`StackMenu.cpp`, `EjerciciosEjemplos.cpp`), ejercicios en pseudocódigo y guía en [`Stack/README.md`](Stack/README.md). |
-| [`Trees/`](Trees/) | Árboles binarios de búsqueda (`BST/`), `AVL/`, `BTree/`, `RedBlackTree/`, ejercicios de casos borde y guía en [`Trees/README.md`](Trees/README.md). |
+| [`Trees/`](Trees/) | Árboles binarios de búsqueda (`BST/`), `AVL/` (incluye visualizador interactivo [`index.html`](Trees/AVL/index.html)), `BTree/`, `RedBlackTree/`, ejercicios de casos borde y guía en [`Trees/README.md`](Trees/README.md). |
 | [`HashTables/`](HashTables/) | Tabla hash básica (`hash_table_basic.cpp`), ejercicios y guía en [`HashTables/README.md`](HashTables/README.md). |
 
 ## Compilación y Ejecución

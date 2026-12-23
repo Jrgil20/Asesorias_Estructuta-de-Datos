@@ -22,6 +22,10 @@ Cuando el árbol se desequilibra, se realizan rotaciones para restaurar el balan
 - **vs. BST:** A diferencia de un BST, un AVL siempre está balanceado, lo que garantiza un rendimiento de O(log n) en el peor de los casos para búsquedas, inserciones y eliminaciones.
 - **vs. Árbol Rojo-Negro:** Los AVL están más estrictamente balanceados. Esto puede llevar a búsquedas más rápidas, pero a costa de operaciones de inserción y eliminación más complejas y costosas.
 
+## Visualizador interactivo
+
+Abre [`index.html`](index.html) en el navegador para practicar inserciones, eliminaciones (incluidos mínimo y máximo) y recorridos animados (in-orden, pre-orden y post-orden) sobre un árbol AVL, con factores de balance, rotaciones y estadísticas en tiempo real. Es un archivo autocontenido sin dependencias externas.
+
 ## Complejidad
 
 | Operación | Complejidad |
